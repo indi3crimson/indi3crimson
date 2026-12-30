@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Prashant Maharana, Senior Flutter Engineer">
+<style>
+text { font-family: 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif }
+/* Newton's cradle: each end ball swings for half the cycle. */
+.l { animation: l 1.8s infinite } .r { animation: r 1.8s infinite }
+@keyframes l { 0%, 50%, 100% { transform: rotate(0); animation-timing-function: cubic-bezier(.2, .6, .4, 1) } 25% { transform: rotate(34deg); animation-timing-function: cubic-bezier(.6, 0, .8, .4) } }
+@keyframes r { 0%, 50% { transform: rotate(0); animation-timing-function: cubic-bezier(.2, .6, .4, 1) } 75% { transform: rotate(-34deg); animation-timing-function: cubic-bezier(.6, 0, .8, .4) } 100% { transform: rotate(0) } }
+@media (prefers-reduced-motion: reduce) { .l, .r { animation: none } }
+</style>
+<defs><radialGradient id="b" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ff8b9f"/><stop offset=".45" stop-color="#e11d48"/><stop offset="1" stop-color="#5c0d23"/></radialGradient></defs>
+<rect width="1200" height="320" rx="20" fill="#14070b"/>
+<text x="64" y="136" font-size="76" font-weight="800" letter-spacing="-2" fill="#ffe8ea">Prashant</text>
+<text x="64" y="212" font-size="76" font-weight="800" letter-spacing="-2" fill="#ffe8ea">Maharana</text>
+<text x="66" y="260" font-size="25" fill="#c99aa2">Senior Flutter Engineer, Gurugram</text>
+<path d="M740 46H1076" stroke="#ffe8ea" stroke-width="6" stroke-linecap="round"/>
+<g class="l" style="transform-origin:800px 46px"><path d="M800 46V216" stroke="#c99aa2" stroke-width="2"/><circle cx="800" cy="216" r="26" fill="url(#b)"/></g>
+<g style="transform-origin:854px 46px"><path d="M854 46V216" stroke="#c99aa2" stroke-width="2"/><circle cx="854" cy="216" r="26" fill="url(#b)"/></g>
+<g style="transform-origin:908px 46px"><path d="M908 46V216" stroke="#c99aa2" stroke-width="2"/><circle cx="908" cy="216" r="26" fill="url(#b)"/></g>
+<g style="transform-origin:962px 46px"><path d="M962 46V216" stroke="#c99aa2" stroke-width="2"/><circle cx="962" cy="216" r="26" fill="url(#b)"/></g>
+<g class="r" style="transform-origin:1016px 46px"><path d="M1016 46V216" stroke="#c99aa2" stroke-width="2"/><circle cx="1016" cy="216" r="26" fill="url(#b)"/></g>
+</svg>
