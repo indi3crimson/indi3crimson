@@ -10,7 +10,7 @@ I build mobile apps in Flutter, mostly for travel and payments. I've been at it 
 | :--- | :--- | :--- |
 | **[Akbar Travels](https://play.google.com/store/apps/details?id=com.akbartravel.AkbarTravels)** | Travel booking app with 1M+ downloads. I led its UI/UX modernisation and helped set its architecture. | Flutter |
 | **[Sasai Fintech](https://play.google.com/store/apps/developer?id=Sasai+Fintech)** | Payments handling 500K+ transactions a month, with biometrics, QR and secure payment flows. Cut transaction failures by 10%. | Flutter |
-| **LevelUp Daily** | Gamified activity tracker for Android that keeps everything on the phone. In progress, and you can [run it in your browser](https://indi3crimson.github.io/#try). | Flutter, Drift |
+| **[LevelUp Daily](https://github.com/indi3crimson/levelup_daily)** | Gamified activity tracker for Android that keeps everything on the phone. In progress, and you can [run it in your browser](https://indi3crimson.github.io/#try). | Flutter, Drift |
 | **MorShop** | E-commerce with local store discovery, scheduled delivery and live order tracking. | Flutter, Firebase |
 | **Purchaz** | B2B marketplace connecting businesses directly with manufacturers. | Flutter, Firebase |
 | **iORG** | Offline-first Android app with camera-assisted data capture. | Kotlin, Java, Room |
